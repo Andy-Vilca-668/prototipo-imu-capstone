@@ -1,1 +1,1 @@
-# munequera-imu-capstone
+# Muñequera IMU - Capstone
